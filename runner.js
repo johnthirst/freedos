@@ -41,7 +41,7 @@ sampleSelect.addEventListener("change", () => {
   if (sampleSelect.value.includes("basic.com")) {
     stdinBox.open = true;
     if (!stdinInput.value.trim()) {
-      stdinInput.value = '10 PRINT "HELLO FROM 8086 DOS!"\n20 A=6*7\n30 PRINT A\nRUN\nSYSTEM\n';
+      stdinInput.value = '10 print "Hello from 8086 DOS!"\n20 a=6*7\n30 print a\nrun\nsystem\n';
     }
   }
 });

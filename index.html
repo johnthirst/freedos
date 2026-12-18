@@ -33,7 +33,7 @@
       <option value="samples/hello.com">hello.com — Minimal INT 21h Hello World</option>
       <option value="samples/test_core.com">test_core.com — Core CPU &amp; DOS INT 21h tests</option>
       <option value="samples/test_mz.exe">test_mz.exe — MZ .EXE relocatable loader test</option>
-      <option value="samples/basic.com">basic.com — 504-byte BootBasic interpreter</option>
+      <option value="samples/basic.com">basic.com — 504-byte BootBasic (lowercase keywords: print, run, system)</option>
     </select>
     <span>or upload <code>.COM/.EXE</code>:</span>
     <input id="dosfile" type="file" accept=".com,.COM,.exe,.EXE">
@@ -50,7 +50,7 @@
   </div>
 
   <details id="stdin-box">
-    <summary>Optional stdin (commands sent to DOS console input)</summary>
+    <summary>Optional stdin (DOS console input — note: BootBasic keywords are lowercase: <code>print</code>, <code>goto</code>, <code>if</code>, <code>run</code>, <code>system</code>)</summary>
     <textarea id="stdin" rows="5" placeholder="Optional lines sent to DOS stdin..."></textarea>
   </details>
 
